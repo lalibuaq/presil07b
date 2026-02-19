@@ -1,0 +1,804 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<JClicProject name="prelit_07b_presil" version="0.1.3">
+ <settings>
+  <title>prelit_01A_presil</title>
+  <revision description="created" date="2/4/26" />
+  <descriptors />
+  <meta_langs>es</meta_langs>
+  <descriptions>
+   <description language="es" />
+  </descriptions>
+  <license type="by-nc-sa" url="https://creativecommons.org/licenses/by-nc-sa/4.0" />
+ </settings>
+ <sequence>
+  <item id="start" name="01" />
+  <item name="02" />
+  <item name="03" />
+  <item name="04" />
+  <item name="05" />
+  <item name="06" />
+  <item name="07" />
+  <item name="08" />
+  <item name="09" />
+  <item name="10" />
+  <item name="11" />
+  <item name="12" />
+  <item name="13" />
+  <item name="14" />
+  <item name="15" />
+ </sequence>
+ <activities>
+  <activity class="@panels.InformationScreen" name="01" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style borderStroke="0.7" markerStroke="5.0">
+      <color background="0xFFFFCC" />
+     </style>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="1" border="true" image="38.png">
+    <style />
+    <shaper class="@Rectangular" cols="1" rows="1" />
+   </cells>
+  </activity>
+  <activity class="@panels.InformationScreen" name="02" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Toca cada uno de los animales silvestres para escuchar su nombre.</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="360.0" cellHeight="291.0" border="true">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell image="zorrillo-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="zorrillo.mp3" />
+    </cell>
+    <cell image="tlacuache-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="tlacuache.mp3" />
+    </cell>
+    <cell image="comadreja-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="comadreja.mp3" />
+    </cell>
+    <cell image="venado-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="venado.mp3" />
+    </cell>
+    <cell image="lechuza-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="lechuza.mp3" />
+    </cell>
+    <cell image="tejón-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="tejón.mp3" />
+    </cell>
+   </cells>
+  </activity>
+  <activity class="@memory.MemoryGame" name="03" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Encuentra los pares de cada animal silvestre.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="358.0" cellHeight="263.0" border="true" id="primary">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell image="zorrillo-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="zorrillo.mp3" />
+    </cell>
+    <cell image="tlacuache-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="tlacuache.mp3" />
+    </cell>
+    <cell image="comadreja-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="comadreja.mp3" />
+    </cell>
+    <cell image="venado-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="venado.mp3" />
+    </cell>
+    <cell image="lechuza-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="lechuza.mp3" />
+    </cell>
+    <cell image="tejón-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="tejón.mp3" />
+    </cell>
+   </cells>
+   <scramble times="31" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@associations.SimpleAssociation" name="04" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Escucha y relaciona cada animal silvestre con su nombre.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="358.0" cellHeight="252.0" border="true" id="primary">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell image="zorrillo-resized.jpg" />
+    <cell image="tlacuache-resized.jpg" />
+    <cell image="comadreja-resized.jpg" />
+    <cell image="venado-resized.jpg" />
+    <cell image="lechuza-resized.jpg" />
+    <cell image="tejón-resized.jpg" />
+   </cells>
+   <cells rows="2" cols="3" cellWidth="178.0" cellHeight="63.0" border="true" id="secondary">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell>
+     <media type="PLAY_AUDIO" level="1" file="zorrillo.mp3" />
+    </cell>
+    <cell>
+     <media type="PLAY_AUDIO" level="1" file="tlacuache.mp3" />
+    </cell>
+    <cell>
+     <media type="PLAY_AUDIO" level="1" file="comadreja.mp3" />
+    </cell>
+    <cell>
+     <media type="PLAY_AUDIO" level="1" file="venado.mp3" />
+    </cell>
+    <cell>
+     <media type="PLAY_AUDIO" level="1" file="lechuza.mp3" />
+    </cell>
+    <cell>
+     <media type="PLAY_AUDIO" level="1" file="tejón.mp3" />
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="BUA" />
+  </activity>
+  <activity class="@panels.Explore" name="05" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Toca cada animal silvestre para ver su nombre.</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="2" cols="3" cellWidth="244.0" cellHeight="235.0" border="true" id="primary">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="2" />
+    <cell id="0" image="zorrillo-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="zorrillo.mp3" />
+    </cell>
+    <cell id="1" image="tlacuache-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="tlacuache.mp3" />
+    </cell>
+    <cell id="2" image="comadreja-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="comadreja.mp3" />
+    </cell>
+    <cell id="3" image="venado-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="venado.mp3" />
+    </cell>
+    <cell id="4" image="lechuza-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="lechuza.mp3" />
+    </cell>
+    <cell id="5" image="tejón-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="tejón.mp3" />
+    </cell>
+   </cells>
+   <cells rows="6" cols="1" cellWidth="325.0" cellHeight="91.0" border="true" id="secondary">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="6" />
+    <cell>
+     <p>zorrillo</p>
+    </cell>
+    <cell>
+     <p>tlacuache</p>
+    </cell>
+    <cell>
+     <p>comadreja</p>
+    </cell>
+    <cell>
+     <p>venado</p>
+    </cell>
+    <cell>
+     <p>lechuza</p>
+    </cell>
+    <cell>
+     <p>tejón</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@associations.ComplexAssociation" name="06" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Clasifica las palabras en largas y cortas.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="3" cols="2" cellWidth="852.0" cellHeight="119.0" border="true" id="primary">
+    <style borderStroke="0.7" markerStroke="5.0">
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="2" rows="3" />
+    <cell id="0" imgAlign="left,middle" image="zorrillo-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="zorrillo.mp3" />
+     <p>zorrillo</p>
+    </cell>
+    <cell id="0" imgAlign="left,middle" image="venado-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="venado.mp3" />
+     <p>venado</p>
+    </cell>
+    <cell id="0" imgAlign="left,middle" image="tlacuache-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="tlacuache.mp3" />
+     <p>tlacuache</p>
+    </cell>
+    <cell id="0" imgAlign="left,middle" image="lechuza-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="lechuza.mp3" />
+     <p>lechuza</p>
+    </cell>
+    <cell id="0" imgAlign="left,middle" image="comadreja-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="comadreja.mp3" />
+     <p>comadreja</p>
+    </cell>
+    <cell id="1" imgAlign="left,middle" image="tejón-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="tejón.mp3" />
+     <p>tejón</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="2" cellWidth="358.0" cellHeight="176.0" border="true" id="secondary">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="2" rows="1" />
+    <cell>
+     <style>
+      <font family="Comic Sans MS" size="72" />
+      <color background="0xFFCCCC" />
+     </style>
+     <p>Palabras largas</p>
+    </cell>
+    <cell>
+     <style>
+      <font family="Comic Sans MS" size="72" />
+      <color background="0xCCFFCC" />
+     </style>
+     <p>Palabras cortas</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="BUA" />
+  </activity>
+  <activity class="@panels.Identify" name="07" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Selecciona las palabras que terminan con la misma letra.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="3" cols="1" cellWidth="770.0" cellHeight="221.0" border="true" id="primary">
+    <style borderStroke="0.7" markerStroke="5.0">
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="3" />
+    <cell id="1" txtAlign="right,middle" imgAlign="left,middle" image="zorrillo-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="zorrillo.mp3" />
+     <p>zorrillo</p>
+    </cell>
+    <cell id="0" txtAlign="right,middle" imgAlign="left,middle" image="tlacuache-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="tlacuache.mp3" />
+     <p>tlacuache</p>
+    </cell>
+    <cell id="1" txtAlign="right,middle" imgAlign="left,middle" image="venado-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="venado.mp3" />
+     <p>venado</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" />
+  </activity>
+  <activity class="@panels.Identify" name="08" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Selecciona las palabras que terminan con la misma letra.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="3" cols="1" cellWidth="800.0" cellHeight="221.0" border="true" id="primary">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="3" />
+    <cell id="1" txtAlign="right,middle" imgAlign="left,middle" image="comadreja-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="comadreja.mp3" />
+     <p>comadreja</p>
+    </cell>
+    <cell id="1" txtAlign="right,middle" imgAlign="left,middle" image="lechuza-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="lechuza.mp3" />
+     <p>lechuza</p>
+    </cell>
+    <cell id="0" txtAlign="right,middle" imgAlign="left,middle" image="tejón-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="tejón.mp3" />
+     <p>tejón</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" />
+  </activity>
+  <activity class="@associations.SimpleAssociation" name="09" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Relaciona cada animal silvestre con su nombre.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="3" cellWidth="381.0" cellHeight="356.0" border="true" id="primary">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell image="zorrillo-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="zorrillo.mp3" />
+    </cell>
+    <cell image="tlacuache-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="tlacuache.mp3" />
+    </cell>
+    <cell image="comadreja-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="comadreja.mp3" />
+    </cell>
+   </cells>
+   <cells rows="1" cols="3" cellWidth="357.0" cellHeight="118.0" border="true" id="secondary">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell>
+     <p>zorrillo</p>
+    </cell>
+    <cell>
+     <p>tlacuache</p>
+    </cell>
+    <cell>
+     <p>comadreja</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="AUB" />
+  </activity>
+  <activity class="@associations.SimpleAssociation" name="10" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Relaciona cada animal silvestre con su nombre.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="3" cellWidth="359.0" cellHeight="361.0" border="true" id="primary">
+    <style>
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell image="venado-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="venado.mp3" />
+    </cell>
+    <cell image="lechuza-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="lechuza.mp3" />
+    </cell>
+    <cell image="tejón-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="tejón.mp3" />
+    </cell>
+   </cells>
+   <cells rows="1" cols="3" cellWidth="366.0" cellHeight="104.0" border="true" id="secondary">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell>
+     <p>venado</p>
+    </cell>
+    <cell>
+     <p>lechuza</p>
+    </cell>
+    <cell>
+     <p>tejón</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="AUB" />
+  </activity>
+  <activity class="@associations.SimpleAssociation" name="11" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Completa las palabras con las letras que hacen falta.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="3" cellWidth="358.0" cellHeight="591.0" border="true" id="primary">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell txtAlign="middle,bottom" image="zorrillo-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="zorrillo.mp3" />
+     <p>zorrill_</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="tlacuache-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="tlacuache.mp3" />
+     <p>tlacuach_</p>
+    </cell>
+    <cell txtAlign="middle,bottom" image="comadreja-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="comadreja.mp3" />
+     <p>_omadreja</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="3" cellWidth="325.0" cellHeight="175.0" border="true" id="secondary">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="3" rows="1" />
+    <cell>
+     <p>o</p>
+    </cell>
+    <cell>
+     <p>e</p>
+    </cell>
+    <cell>
+     <p>c</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="true" secondary="true" />
+   <layout position="AUB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="12" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Escribe la letra que falta para completar el nombre del animal silvestre.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="1" cellWidth="854.0" cellHeight="457.0" border="true" id="primary">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell id="0" txtAlign="right,middle" imgAlign="left,middle" image="venado-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="venado.mp3" />
+     <p>venad_</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" cellWidth="351.0" cellHeight="409.0" border="true" id="answers">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell>
+     <p>o</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="13" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Escribe la letra que falta para completar el nombre del animal silvestre.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="1" cellWidth="804.0" cellHeight="457.0" border="true" id="primary">
+    <style borderStroke="0.7" markerStroke="5.0">
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell id="0" txtAlign="right,middle" imgAlign="left,middle" image="lechuza-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="lechuza.mp3" />
+     <p>lechuz_</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" cellWidth="392.0" cellHeight="409.0" border="true" id="answers">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell>
+     <p>a</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@text.WrittenAnswer" name="14" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Escribe la letra que falta para completar el nombre del animal silvestre.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="1" cols="1" cellWidth="1060.0" cellHeight="510.0" border="true" id="primary">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell id="0" txtAlign="right,middle" imgAlign="left,middle" image="tejón-resized.jpg">
+     <media type="PLAY_AUDIO" level="1" file="tejón.mp3" />
+     <p>tejó_</p>
+    </cell>
+   </cells>
+   <cells rows="1" cols="1" cellWidth="367.0" cellHeight="409.0" border="true" id="answers">
+    <style>
+     <font family="Comic Sans MS" size="72" />
+     <color background="0xFFFFFF" />
+    </style>
+    <shaper class="@Rectangular" cols="1" rows="1" />
+    <cell>
+     <p>n</p>
+    </cell>
+   </cells>
+   <scramble times="31" primary="false" />
+   <layout position="AB" />
+  </activity>
+  <activity class="@puzzles.DoublePuzzle" name="15" code="">
+   <description />
+   <messages>
+    <cell type="initial">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>Completa el rompecabezas.</p>
+    </cell>
+    <cell type="final">
+     <style>
+      <color background="0xFFFFCC" />
+     </style>
+     <p>¡Muy bien!</p>
+    </cell>
+   </messages>
+   <settings margin="8" dragCells="true" report="true" reportActions="false">
+    <container bgColor="0xFFFFCC">
+     <counters time="false" actions="false" score="false" />
+    </container>
+    <window bgColor="0xFFFFCC" border="true" />
+    <skin file="@simple.xml" />
+   </settings>
+   <cells rows="2" cols="4" border="true" image="zorrillo-resized.jpg">
+    <style />
+    <shaper class="@ClassicJigSaw" cols="4" rows="2" />
+   </cells>
+   <scramble times="31" />
+   <layout position="AB" />
+  </activity>
+ </activities>
+ <mediaBag>
+  <media name="comadreja-resized.jpg" file="comadreja-resized.jpg" />
+  <media name="lechuza-resized.jpg" file="lechuza-resized.jpg" />
+  <media name="tejón-resized.jpg" file="tejon-resized.jpg" />
+  <media name="tlacuache-resized.jpg" file="tlacuache-resized.jpg" />
+  <media name="venado-resized.jpg" file="venado-resized.jpg" />
+  <media name="zorrillo-resized.jpg" file="zorrillo-resized.jpg" />
+  <media name="comadreja.mp3" file="comadreja.mp3" />
+  <media name="lechuza.mp3" file="lechuza.mp3" />
+  <media name="tejón.mp3" file="tejon.mp3" />
+  <media name="tlacuache.mp3" file="tlacuache.mp3" />
+  <media name="venado.mp3" file="venado.mp3" />
+  <media name="zorrillo.mp3" file="zorrillo.mp3" />
+  <media name="38.png" file="38.png" />
+ </mediaBag>
+</JClicProject>
+
